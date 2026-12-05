@@ -1,0 +1,18 @@
+{
+  "day": 22,
+  "score": 0.6331333333333333,
+  "trees": 3619,
+  "co2": 145,
+  "renewable": 72,
+  "ocean": 3.7,
+  "air": 58,
+  "wildlife": 26,
+  "date": "Nov 27, 2026",
+  "treesPct": 72.38,
+  "co2Pct": 72.5,
+  "renewPct": 72,
+  "oceanPct": 37,
+  "airPct": 100,
+  "wildPct": 26,
+  "scoreLabel": "Good"
+}
